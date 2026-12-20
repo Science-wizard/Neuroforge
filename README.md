@@ -10,6 +10,12 @@ Enhancing learning!!
 ![Neuroscience](https://img.shields.io/badge/Domain-Neuroscience-8B5CF6)
 ![Education](https://img.shields.io/badge/Approach-Evidence--Based-FF9F43)
 
+> **🌐 Live site:** the static site in [`docs/`](docs/index.html) brings this vision to life —
+> the five principles, brain science, the six-stage reading protocol, retention labs,
+> the Deconstruct → Understand → Reconstruct framework, mental models, the 30-day
+> journey, and a local Learning Lab (session planner, deep-work timer, Feynman
+> laboratory, confusion log). Deploy via GitHub Pages from `main` / `docs`.
+
 ---
 
 # 1. PROJECT VISION

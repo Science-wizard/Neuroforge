@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuroforge — Understand Anything. Master Everything.</title>
+<meta name="description" content="Neuroforge teaches how to learn anything: the science of the brain, active reading, retention, mental models, and a 30-day journey from passive consumer to independent learner.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%232b1b69'/%3E%3Ccircle cx='11' cy='12' r='3' fill='%2300c2d1'/%3E%3Ccircle cx='21' cy='11' r='3' fill='%23ff6b57'/%3E%3Ccircle cx='16' cy='21' r='3.5' fill='%237c5cff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Neuroforge home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#2b1b69"/><circle cx="13" cy="14" r="3.4" fill="#00c2d1"/><circle cx="27" cy="13" r="3.4" fill="#ff6b57"/><circle cx="20" cy="26" r="4" fill="#7c5cff"/><path d="M15 16 24 15M14 17l4 6M26 16l-4 7" stroke="#fff" stroke-width="1.6" opacity=".7"/></svg>
+    <span>Neuro<em>forge</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#principles">Principles</a><a href="#brain">Brain</a><a href="#reading">Reading</a>
+    <a href="#retention">Retain</a><a href="#deconstruct">Deconstruct</a><a href="#models">Models</a>
+    <a href="#journey">30 days</a><a href="#lab">Lab</a>
+  </nav>
+  <div class="nav-cta">
+    <a class="gh" href="https://github.com/Science-wizard/Neuroforge" target="_blank" rel="noreferrer">GitHub ↗</a>
+    <a class="btn btn-dark btn-sm" href="#journey">Start Day 1</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <a href="#principles">Principles</a><a href="#brain">Brain</a><a href="#reading">Reading</a><a href="#retention">Retain</a><a href="#deconstruct">Deconstruct</a><a href="#models">Models</a><a href="#journey">30 days</a><a href="#lab">Lab</a>
+</div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow glow-a"></div><div class="hero-glow glow-b"></div><div class="hero-glow glow-c"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal"><span class="dot"></span> The science &amp; art of becoming an extraordinary learner</p>
+      <h1 class="reveal">Understand <em>anything.</em><br>Master <span class="grad-text">everything.</span><br><span class="h1-small">Evolve continuously.</span></h1>
+      <p class="hero-sub reveal">Neuroforge doesn’t throw textbooks at you. It teaches you <strong>how to approach</strong> a subject — how to read it, question it, break it apart, remember it, connect it, and eventually reconstruct it on your own.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#journey">Begin the 30-day journey ↓</a>
+        <a class="btn btn-ghost" href="#reading">Learn the reading protocol</a>
+      </div>
+      <div class="hero-stats reveal" aria-label="At a glance">
+        <div><strong>5</strong><span>core principles</span></div>
+        <div><strong>6</strong><span>deconstruction stages</span></div>
+        <div><strong>7</strong><span>levels of mastery</span></div>
+        <div><strong>30</strong><span>days to begin</span></div>
+        <div><strong>10</strong><span>practical challenges</span></div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+  </section>
+
+  <!-- VISION -->
+  <section class="section wrap" id="vision">
+    <div class="split">
+      <div class="reveal">
+        <p class="kicker coral">01 · The vision</p>
+        <h2>Not more information.<br><em>A better way to acquire it.</em></h2>
+        <p class="lead">Imagine wanting quantum mechanics, advanced mathematics, AI, semiconductor physics, neuroscience, cryptography or astrophysics — and instead of drowning in formulas, being taught <strong>how to think your way in</strong>.</p>
+        <p>That is Neuroforge: from passive consumer of information to an independent, curious, analytical learner who can investigate unfamiliar subjects alone.</p>
+        <a class="btn btn-dark" href="#deconstruct">See the framework ↓</a>
+      </div>
+      <div class="question-card reveal">
+        <p class="qc-title">The questions every learner actually asks</p>
+        <ul class="q-list">
+          <li>How should I read this?</li><li>How do I divide a complicated concept?</li>
+          <li>How long should I spend on one difficult paragraph?</li>
+          <li>How do I know I genuinely understand it?</li>
+          <li>How do I remember it months later?</li>
+          <li>How do I connect it to what I already know?</li>
+          <li>How do I develop intuition — not just answers?</li>
+        </ul>
+        <p class="qc-foot">This site answers each one — then makes you practise it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPLES -->
+  <section class="section band-indigo" id="principles">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker cyan">02 · Core philosophy</p>
+        <h2>Five principles.<br><em>Everything else follows.</em></h2>
+      </div>
+      <div class="principles-grid" id="principlesGrid"></div>
+    </div>
+  </section>
+
+  <!-- BRAIN -->
+  <section class="section wrap" id="brain">
+    <div class="section-head reveal">
+      <p class="kicker violet">03 · Scientific foundation</p>
+      <h2>Learning is biology<br><em>before it is willpower.</em></h2>
+      <p class="lead narrow">Your brain physically changes as you learn. Understand the machinery — neuroplasticity, memory, attention, sleep — and you stop fighting your own hardware.</p>
+    </div>
+
+    <div class="brain-lab reveal">
+      <div class="brain-lab-copy">
+        <h3>Watch a pathway strengthen</h3>
+        <p>Repeated, attended activation strengthens synapses — the essence of <strong>neuroplasticity</strong> (long-term potentiation). But repetition alone isn’t enough: <strong>quality, attention, feedback and difficulty</strong> decide what sticks.</p>
+        <div class="lab-controls">
+          <button class="btn btn-primary btn-sm" id="fireBtn">⚡ Fire the pathway</button>
+          <button class="btn btn-ghost btn-sm" id="resetBrainBtn">Reset</button>
+        </div>
+        <p class="meter-label">Synaptic strength <strong id="strengthVal">12%</strong></p>
+        <div class="meter" role="meter" aria-label="Synaptic strength" aria-valuemin="0" aria-valuemax="100" aria-valuenow="12" id="strengthMeter"><span id="strengthBar" style="width:12%"></span></div>
+        <p class="fineprint">Illustrative educational model — not a measurement of your brain. Real plasticity also involves dendritic remodelling, myelination by oligodendrocytes, astrocyte support and microglial pruning.</p>
+      </div>
+      <canvas id="brainCanvas" width="640" height="420" aria-label="Animated neural network visualization"></canvas>
+    </div>
+
+    <div class="cards-3" id="brainCards"></div>
+  </section>
+
+  <!-- READING -->
+  <section class="section band-lav" id="reading">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker violet">04 · Level 2 — The art of reading</p>
+        <h2>Read a textbook chapter<br><em>like a scientist.</em></h2>
+        <p class="lead narrow">A repeatable six-stage protocol for textbooks, papers and brutal engineering material. Work through it:</p>
+      </div>
+
+      <div class="protocol reveal">
+        <ol class="protocol-steps" id="protocolSteps" role="tablist" aria-label="Reading protocol stages"></ol>
+        <div class="protocol-panel" role="tabpanel">
+          <p class="pp-stage" id="ppStage"></p>
+          <h3 id="ppTitle"></h3>
+          <p id="ppBody"></p>
+          <ul class="pp-list" id="ppList"></ul>
+          <div class="pp-nav">
+            <button class="btn btn-ghost btn-sm" id="ppPrev">← Previous</button>
+            <span id="ppCount"></span>
+            <button class="btn btn-dark btn-sm" id="ppNext">Next stage →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="timing reveal">
+        <h3>How long per concept? <span>Start here — then adjust to difficulty.</span></h3>
+        <div class="timing-bars" id="timingBars"></div>
+        <p class="fineprint">A hard mathematical proof may need far longer than a simple definition. Shrink or stretch the unit to match conceptual complexity — there is no universal number of minutes.</p>
+      </div>
+
+      <div class="two-up">
+        <article class="mini-card reveal">
+          <p class="tag t-cyan">Difficult paragraph</p>
+          <h3>Read once. Then rebuild it.</h3>
+          <ol class="steps-sm">
+            <li>Read once, uninterrupted. Find the <strong>main claim</strong>.</li>
+            <li>Mark unfamiliar terms &amp; how sentences relate.</li>
+            <li>Rewrite it in simpler language. Build an example.</li>
+            <li>Close it. Explain it aloud. Note what’s still unclear.</li>
+          </ol>
+        </article>
+        <article class="mini-card reveal">
+          <p class="tag t-coral">Reading mathematics</p>
+          <h3><em>V = IR</em> is not a formula to copy.</h3>
+          <p>Ask: what does voltage <em>represent</em>? What is current? Why are they related? What happens when resistance changes? When does Ohm’s law actually apply?</p>
+          <p class="eq-note">Expression ≠ interpretation. Always learn both.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RETENTION -->
+  <section class="section wrap" id="retention">
+    <div class="section-head reveal">
+      <p class="kicker emerald">05 · The science of retention</p>
+      <h2>Remembering is a skill.<br><em>Retrieval is the gym.</em></h2>
+      <p class="lead narrow">Re-reading feels like learning. <strong>Retrieving</strong> is what builds durable memory. Try the lab — close the answer, reconstruct it yourself.</p>
+    </div>
+
+    <div class="recall-lab reveal">
+      <div class="recall-head">
+        <div><p class="tag t-emerald">Active Recall Laboratory</p><h3 id="recallConcept">Voltage</h3><p id="recallPrompt"></p></div>
+        <div class="recall-score" aria-live="polite"><strong id="recallScore">0 / 3</strong><span>concepts mastered</span></div>
+      </div>
+      <label class="flabel" for="recallInput">Your explanation (from memory — no peeking above!)</label>
+      <textarea id="recallInput" rows="4" placeholder="Explain in your own words… aim for: voltage, current, resistance, relationship…"></textarea>
+      <div class="lab-controls">
+        <button class="btn btn-primary" id="recallCheck">Check my recall</button>
+        <button class="btn btn-ghost" id="recallPeek">Show model answer</button>
+      </div>
+      <p class="feedback" id="recallFeedback" aria-live="polite"></p>
+      <div class="recall-nav"><button class="chip active" data-recall="0">Voltage</button><button class="chip" data-recall="1">Fourier Transform</button><button class="chip" data-recall="2">Neuroplasticity</button></div>
+    </div>
+
+    <div class="retention-grid" id="retentionGrid"></div>
+
+    <div class="spaced reveal">
+      <h3>Spaced repetition, visualised</h3>
+      <p>Review at expanding intervals — <strong>1 → 3 → 7 → 14 → 30 days</strong> is a starting schedule, tuned by your retrieval performance and how long you need to retain it.</p>
+      <div class="spaced-track" id="spacedTrack"></div>
+      <p class="fineprint" id="spacedNote">Click a checkpoint to see what happens there.</p>
+    </div>
+  </section>
+
+  <!-- DECONSTRUCT -->
+  <section class="section band-indigo" id="deconstruct">
+    <div class="wrap">
+      <div class="section-head light reveal">
+        <p class="kicker coral">06 · The heart of Neuroforge</p>
+        <h2>Deconstruct → Understand →<br><em>Reconstruct.</em></h2>
+        <p class="lead narrow light">For subjects that look impossible. Six stages, applied to one worked example: a mobile communication system.</p>
+      </div>
+      <div class="decon-grid">
+        <ol class="decon-list reveal" id="deconList"></ol>
+        <div class="decon-panel reveal">
+          <p class="tag t-coral" id="deconStage"></p>
+          <h3 id="deconTitle"></h3>
+          <p id="deconBody"></p>
+          <div class="decon-chips" id="deconChips"></div>
+        </div>
+      </div>
+      <div class="representations reveal">
+        <p>One concept, six representations — verbal, mathematical, visual, physical, computational, real-world. If you can move between them, you understand it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODELS + CONNECTIONS -->
+  <section class="section wrap" id="models">
+    <div class="section-head reveal">
+      <p class="kicker cyan">07 · Mental models &amp; connections</p>
+      <h2>Thinking frameworks<br><em>that transfer everywhere.</em></h2>
+      <p class="lead narrow">Knowledge shouldn’t be thousands of disconnected facts. Build models — then connect territories that secretly share the same structure.</p>
+    </div>
+    <div class="filter-row reveal" id="modelFilters" role="tablist" aria-label="Filter mental models"></div>
+    <div class="cards-3" id="modelGrid"></div>
+
+    <div class="connection-engine reveal">
+      <div>
+        <p class="tag t-violet">Connection Map</p>
+        <h3>Complex numbers →<br>electrical engineering →<br>quantum mechanics.</h3>
+        <p>Rotations, oscillations and states — one structure, three disciplines. Tap a connection to explore it. Genuine structural similarity, never superficial analogy.</p>
+        <ul class="conn-list" id="connList"></ul>
+      </div>
+      <div class="conn-detail" aria-live="polite">
+        <p class="tag t-cyan" id="connTag">Selected connection</p>
+        <h4 id="connTitle"></h4>
+        <p id="connBody"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTIONS + LEVELS -->
+  <section class="section band-ivory2" id="questions">
+    <div class="wrap">
+      <div class="split rev">
+        <div class="reveal">
+          <p class="kicker coral">08 · Ask better questions</p>
+          <h2>Climb from <em>“what is it?”</em><br>to <em>“can I create with it?”</em></h2>
+          <p class="lead">Nine levels of investigation. Click each rung — notice how the same concept (the Fourier Transform) deepens.</p>
+          <div class="ladder" id="ladder"></div>
+        </div>
+        <div class="ladder-panel reveal" aria-live="polite">
+          <p class="tag t-coral" id="ladderTag"></p>
+          <h3 id="ladderQ"></h3>
+          <p id="ladderBody"></p>
+          <p class="eq-note" id="ladderExample"></p>
+        </div>
+      </div>
+
+      <div class="section-head reveal" style="margin-top:5rem">
+        <p class="kicker violet">09 · Progressive levels</p>
+        <h2>From Observer<br><em>to Creator.</em></h2>
+        <p class="lead narrow">Progress is earned through demonstrated competence — never time spent on a website.</p>
+      </div>
+      <div class="levels-track reveal" id="levelsTrack"></div>
+      <p class="level-detail reveal" id="levelDetail" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 30 DAY JOURNEY -->
+  <section class="section wrap" id="journey">
+    <div class="section-head reveal">
+      <p class="kicker emerald">10 · The first 30 days</p>
+      <h2>Thirty days to start.<br><em>A lifetime to master.</em></h2>
+      <p class="lead narrow">An adjustable introduction — not expertise in a month. Each week builds on the last: understand learning, develop techniques, develop reasoning, connect &amp; create.</p>
+    </div>
+    <div class="week-tabs reveal" id="weekTabs" role="tablist"></div>
+    <div class="week-panel reveal">
+      <div class="week-days" id="weekDays"></div>
+      <button class="btn btn-dark" id="markWeekBtn">Mark this week complete ✓</button>
+      <span class="week-progress" id="weekProgress" aria-live="polite"></span>
+    </div>
+
+    <div class="thinkers reveal">
+      <h3>Learn from extraordinary thinkers — their <em>methods</em>, not their myths</h3>
+      <div class="thinker-row" id="thinkerRow"></div>
+    </div>
+  </section>
+
+  <!-- LAB -->
+  <section class="section band-lav" id="lab">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker violet">11 · The Learning Optimization Lab</p>
+        <h2>Your workspace.<br><em>Everything saves locally.</em></h2>
+        <p class="lead narrow">Plan a session, run a deep-work timer, teach it back (Feynman), and log your confusion. No account — your browser is the notebook.</p>
+      </div>
+
+      <div class="lab-grid">
+        <article class="lab-card reveal">
+          <p class="tag t-cyan">Session planner</p>
+          <h3>Build a 25–90 min session</h3>
+          <label class="flabel" for="sessSubject">Subject / concept</label>
+          <input id="sessSubject" type="text" placeholder="e.g. Fourier Transform">
+          <label class="flabel" for="sessMinutes">Available minutes: <strong id="sessMinutesVal">60</strong></label>
+          <input id="sessMinutes" type="range" min="25" max="90" step="5" value="60">
+          <div class="session-plan" id="sessionPlan" aria-live="polite"></div>
+        </article>
+
+        <article class="lab-card reveal">
+          <p class="tag t-coral">Deep work timer</p>
+          <h3>One concept. No switching.</h3>
+          <p class="timer-display" id="timerDisplay">25:00</p>
+          <div class="lab-controls">
+            <button class="chip timer-preset active" data-min="25">25m focus</button>
+            <button class="chip timer-preset" data-min="50">50m deep</button>
+            <button class="chip timer-preset" data-min="10">10m sprint</button>
+          </div>
+          <div class="lab-controls">
+            <button class="btn btn-primary btn-sm" id="timerStart">Start</button>
+            <button class="btn btn-ghost btn-sm" id="timerReset">Reset</button>
+          </div>
+          <p class="fineprint">Frequently switching between feeds, messages and textbooks taxes attention. Protect the session; take real breaks.</p>
+        </article>
+
+        <article class="lab-card reveal">
+          <p class="tag t-emerald">Feynman laboratory</p>
+          <h3>Explain it to a curious 12-year-old</h3>
+          <label class="flabel" for="feynmanText">Your explanation</label>
+          <textarea id="feynmanText" rows="5" placeholder="Electromagnetic induction is like…"></textarea>
+          <p class="fineprint"><span id="feynmanCount">0</span> words · <span id="feynmanSaved">not saved yet</span></p>
+          <div class="check-row">
+            <label><input type="checkbox" class="feyn-check"> I used simple language</label>
+            <label><input type="checkbox" class="feyn-check"> I gave an example</label>
+            <label><input type="checkbox" class="feyn-check"> I found a gap to revisit</label>
+            <label><input type="checkbox" class="feyn-check"> I can say <em>why</em> it happens</label>
+          </div>
+          <button class="btn btn-dark btn-sm" id="feynmanSave">Save explanation</button>
+        </article>
+
+        <article class="lab-card reveal">
+          <p class="tag t-violet">Confusion log</p>
+          <h3>Confusion is data. Log it.</h3>
+          <label class="flabel" for="confusionInput">What exactly is confusing?</label>
+          <input id="confusionInput" type="text" placeholder="e.g. Why does the sign flip in integration by parts?">
+          <button class="btn btn-primary btn-sm" id="confusionAdd" style="margin-top:.6rem">Add to log</button>
+          <ul class="confusion-list" id="confusionList"></ul>
+          <p class="fineprint" id="confusionEmpty">Empty log = either mastery, or you’re not asking hard enough questions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHALLENGES -->
+  <section class="section wrap" id="challenges">
+    <div class="section-head reveal">
+      <p class="kicker coral">12 · Practical challenges</p>
+      <h2>Experiential, always.<br><em>Pick one. Do it today.</em></h2>
+    </div>
+    <div class="challenge-grid" id="challengeGrid"></div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final reveal">
+    <div class="wrap final-inner">
+      <p class="kicker cyan">The ultimate philosophy</p>
+      <blockquote>“Teach people not what to think —<br><em>how to think, how to learn,</em> and how to keep<br>becoming better thinkers.”</blockquote>
+      <p>Enter believing complicated subjects are inaccessible. Leave knowing how to approach them.<br>Enter believing intelligence is fixed. Leave knowing it can be trained.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-primary" href="#journey">Start Day 1 — What learning means</a>
+        <a class="btn btn-light" href="https://github.com/Science-wizard/Neuroforge" target="_blank" rel="noreferrer">Read the full vision on GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand light" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#fff"/><circle cx="13" cy="14" r="3.4" fill="#00c2d1"/><circle cx="27" cy="13" r="3.4" fill="#ff6b57"/><circle cx="20" cy="26" r="4" fill="#7c5cff"/></svg><span>Neuro<em>forge</em></span></a>
+    <p>The frontier of human learning.<br><span>Every difficult concept is an unexplored territory. Every question is an invitation.</span></p>
+    <nav aria-label="Footer"><a href="#principles">Principles</a><a href="#brain">Brain</a><a href="#journey">30 days</a><a href="#lab">Lab</a><a href="https://github.com/Science-wizard/Neuroforge" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+    <p class="fineprint light">Educational visualizations are illustrative models, not measurements of your brain. Recall, reviews and logs are stored only in your browser (localStorage).</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
